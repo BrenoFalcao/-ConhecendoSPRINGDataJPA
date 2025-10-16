@@ -1,0 +1,7 @@
+| Método | Endpoint       | Descrição                       |
+| ------ | -------------- | ------------------------------- |
+| `POST` | `/alunos`      | Cadastrar novo aluno            |
+| `GET`  | `/alunos`      | Listar todos os alunos          |
+| `GET`  | `/alunos/{id}` | Buscar aluno por ID             |
+| `POST` | `/avaliacoes`  | Cadastrar nova avaliação física |
+| `GET`  | `/avaliacoes`  | Listar todas as avaliações      |
